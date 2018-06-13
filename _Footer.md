@@ -1,0 +1,1 @@
+Copyright © 2018 by [Lars Gaubisch](https://www.linkedin.com/in/lars-gaubisch-a6b1a423/)
